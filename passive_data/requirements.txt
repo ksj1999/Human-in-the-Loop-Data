@@ -1,0 +1,5 @@
+requests
+beautifulsoup4
+pandas
+praw
+python-dotenv
